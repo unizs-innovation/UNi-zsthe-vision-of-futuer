@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UNI-ZS — The Vision of Future</title>
+
+  <!-- Favicon (Logo in browser tab) -->
+  <link rel="icon" type="image/png" href="logo.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- particle background -->
+  <div id="tsparticles" class="bg-particles"></div>
+
+  <!-- HEADER -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="logo.png" alt="UNI-ZS logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">UNI-ZS</span>
+          <small class="brand-tag">The Vision of Future</small>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#problems">Problems</a>
+        <a href="#innovations">Innovations</a>
+        <a href="#mission">Mission</a>
+        <a href="#contact" class="btn-ghost">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left glass">
+        <h1 class="hero-title">We build tech that fixes public problems.</h1>
+        <p class="hero-sub">UNI-ZS is a Social Innovation Lab creating affordable robots, drones, IoT and automation solutions for communities.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="openPopup()">Start Innovation</button>
+          <a class="btn btn-outline" href="#innovations">See Innovations</a>
+        </div>
+
+        <div class="stats">
+          <div><strong>12</strong><span>Live Prototypes</span></div>
+          <div><strong>6</strong><span>Active Projects</span></div>
+          <div><strong>50+</strong><span>Community Tests</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="floating-card glass" id="card1" data-depth="20">
+          <h3>Humanoid Road Cleaner</h3>
+          <p>Autonomous unit for small-scale public sweep & collection.</p>
+        </div>
+
+        <div class="floating-card glass" id="card2" data-depth="40">
+          <h3>IoT Water Monitor</h3>
+          <p>Low-cost sensors to prevent water waste and contamination.</p>
+        </div>
+
+        <div class="floating-card glass" id="card3" data-depth="60">
+          <h3>Drone Rescue Assist</h3>
+          <p>Quick-response drone for emergencies and surveys.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PROBLEMS SECTION -->
+  <section id="problems" class="section">
+    <div class="container">
+      <h2>Problems We Solve</h2>
+      <div class="grid">
+        <div class="tile glass">Waste Management</div>
+        <div class="tile glass">Public Safety</div>
+        <div class="tile glass">Water Management</div>
+        <div class="tile glass">Agriculture Efficiency</div>
+        <div class="tile glass">Traffic & Parking</div>
+        <div class="tile glass">Disaster Response</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INNOVATIONS SECTION -->
+  <section id="innovations" class="section alt">
+    <div class="container">
+      <h2>Our Innovations</h2>
+      <div class="grid">
+        <article class="project glass">
+          <h3>Humanoid Sorter</h3>
+          <p>AI-assisted waste-segregation robot with internal bins.</p>
+        </article>
+
+        <article class="project glass">
+          <h3>Village IoT Kit</h3>
+          <p>Plug-and-deploy sensors for water and soil monitoring.</p>
+        </article>
+
+        <article class="project glass">
+          <h3>Emergency Drone</h3>
+          <p>Autonomous routing and payload drop for rescue missions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION SECTION -->
+  <section id="mission" class="section">
+    <div class="container">
+      <h2>Our Mission</h2>
+      <p>
+        At UNI-ZS we design and deploy practical, low-cost technology to solve problems faced by communities. 
+        We focus on field testing, iterative prototypes, and partnerships with local bodies to deliver measurable impact.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section alt">
+    <div class="container contact-grid">
+      <div class="contact-card glass">
+        <h3>Get in touch</h3>
+        <p>Email: <a href="mailto:unizsthevisionfutuer@gmail.com">unizsthevisionfutuer@gmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/917010355380">7010355380</a></p>
+        <p>Location: Karur, Tamil Nadu</p>
+      </div>
+
+      <form class="contact-form glass" onsubmit="sendForm(event)">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="msg" placeholder="Brief about the problem / idea"></textarea>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-left">© <span id="year"></span> UNI-ZS — The Vision of Future</div>
+
+      <div class="footer-right">
+        Follow:
+        <a href="https://www.youtube.com/channel/UC3KVoxW34GAaxtMi4JfLXIg" target="_blank">YouTube</a> •
+        <a href="https://www.instagram.com/unizs_team/" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POPUP -->
+  <div id="popup" class="popup" aria-hidden="true">
+    <div class="popup-content glass">
+      <h2>Start Innovation</h2>
+      <ul>
+        <li>Robotics</li>
+        <li>Drone Technologies</li>
+        <li>CubeSat Experiments</li>
+        <li>IoT & Automation</li>
+        <li>Ethical Hacking</li>
+        <li>Community Projects</li>
+      </ul>
+      <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.7.1/tsparticles.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

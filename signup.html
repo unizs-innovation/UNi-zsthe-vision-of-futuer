@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNI-ZS | Sign Up</title>
+
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .signup-container {
+            width: 350px;
+            margin: 80px auto;
+            background: #ffffff10;
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 0 20px #00eaff30;
+            color: #fff;
+        }
+
+        .signup-container h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-family: Orbitron, sans-serif;
+            letter-spacing: 2px;
+        }
+
+        .signup-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .signup-btn {
+            width: 100%;
+            padding: 12px;
+            background: #00eaff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: #000;
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .signup-btn:hover {
+            background: #00bcd4;
+        }
+
+        .login-text {
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .login-text a {
+            color: #00eaff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-container">
+        <h2>Create Account</h2>
+
+        <form id="signupForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="password" id="password" placeholder="Create Password" required>
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+            <button class="signup-btn" type="submit">Create Account</button>
+
+            <p class="login-text">Already have an account? <a href="login.html">Login</a></p>
+        </form>
+    </div>
+
+<script>
+document.getElementById("signupForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let pass = document.getElementById("password").value.trim();
+    let confirmPass = document.getElementById("confirmPassword").value.trim();
+
+    if (pass !== confirmPass) {
+        alert("Passwords do not match!");
+        return;
+    }
+
+    // Save user data to localStorage
+    let user = {
+        name: name,
+        email: email,
+        password: pass
+    };
+
+    localStorage.setItem("uni_zs_user_" + email, JSON.stringify(user));
+
+    alert("Account created successfully! Please login.");
+
+    window.location.href = "login.html";
+});
+</script>
+
+</body>
+</html>
